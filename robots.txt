@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://c6mp7wwhph-sketch.github.io/sitemap.xml
